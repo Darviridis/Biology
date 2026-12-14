@@ -61,6 +61,22 @@ https://youtu.be/z8M4EciPpYI?si=BmHU9ZqkC_shlo4E
 Peptide bond formation | Macromolecules | Biology | Khan Academy
 https://youtu.be/nv2kfBFkv4s?si=YvHdvG5JL_oEjXGs
 
+Introduction to chirality | Stereochemistry | Organic chemistry | Khan Academy 
+https://youtu.be/tk-SNvCPLCE?si=T3QSVGTJL2bkERjn 
+
+Stereoisomers, enantiomers, diastereomers, constitutional isomers and meso compounds | Khan Academy 
+https://youtu.be/457xnJv80O0?si=wMlwhrCxrNa4GOJv 
+
+Resonance
+https://youtu.be/6XOm3Km7r30?si=C-fnfF2dFnCY_tow
+
+Chair and boat shapes for cyclohexane | Organic chemistry | Khan Academy
+https://youtu.be/YUEkOBvJSNg?si=ue5YViTXJAn7dsS9
+
+Amides, anhydrides, esters, and acyl chlorides | Organic chemistry | Khan Academy
+https://youtu.be/SRPQ62dR6b4?si=qzWaiyfQIwvLpFFf
+
+
 ## 5. Four classes of biomolecules: carbohydrates, lipids, proteins (amino acids), and nucleic acids (nucleotides).
 
 
